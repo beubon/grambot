@@ -1,0 +1,381 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>GRAMBOT $GB - Make TON Great Again</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Abril+Fatface&family=DM+Serif+Display&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+  <style>
+    body {
+      font-family: 'DM Serif Display', serif;
+      background: #FDF6E3;
+      background-image: radial-gradient(#0088CC 1px, transparent 1px);
+      background-size: 20px 20px;
+      color: #2B2B2B;
+    }
+    .heading-font { font-family: 'Abril Fatface', cursive; }
+    .mono-font { font-family: 'Space Mono', monospace; }
+    .retro-border {
+      border: 4px solid #2B2B2B;
+      box-shadow: 8px 8px 0px #2B2B2B;
+    }
+    .retro-btn {
+      background: #0088CC;
+      color: #FDF6E3;
+      border: 3px solid #2B2B2B;
+      box-shadow: 5px 5px 0px #2B2B2B;
+      transition: all 0.1s ease;
+    }
+    .retro-btn:hover {
+      transform: translate(2px, 2px);
+      box-shadow: 3px 3px 0px #2B2B2B;
+    }
+    .zigzag {
+      background: linear-gradient(135deg, #2B2B2B 25%, transparent 25%) -10px 0,
+        linear-gradient(225deg, #2B2B2B 25%, transparent 25%) -10px 0,
+        linear-gradient(315deg, #2B2B2B 25%, transparent 25%),
+        linear-gradient(45deg, #2B2B2B 25%, transparent 25%);
+      background-size: 20px 20px;
+      height: 10px;
+    }
+    .terminal {
+      background: #0D0208;
+      border: 4px solid #2B2B2B;
+      box-shadow: 8px 8px 0px #2B2B2B, inset 0 0 20px rgba(0, 255, 65, 0.1);
+      color: #00FF41;
+      font-family: 'Space Mono', monospace;
+      position: relative;
+      overflow: hidden;
+    }
+    .terminal::before {
+      content: "";
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      background: repeating-linear-gradient(
+        0deg,
+        rgba(0, 0, 0, 0.15),
+        rgba(0, 0, 0, 0.15) 1px,
+        transparent 1px,
+        transparent 2px
+      );
+      pointer-events: none;
+    }
+    .terminal-header {
+      background: #2B2B2B;
+      color: #FDF6E3;
+      padding: 8px 16px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      border-bottom: 2px solid #00FF41;
+    }
+    .terminal-dots {
+      display: flex;
+      gap: 6px;
+    }
+    .terminal-dot {
+      width: 12px;
+      height: 12px;
+      border-radius: 50%;
+      border: 1px solid #0D0208;
+    }
+    .dot-red { background: #FF5F56; }
+    .dot-yellow { background: #FFBD2E; }
+    .dot-green { background: #27C93F; }
+    .terminal-content {
+      padding: 20px;
+      text-shadow: 0 0 5px rgba(0, 255, 65, 0.5);
+      line-height: 1.6;
+    }
+    .prompt { color: #F7B500; }
+    .comment { color: #0088CC; opacity: 0.7; }
+    .success { color: #27C93F; }
+    .cursor {
+      display: inline-block;
+      width: 10px;
+      height: 18px;
+      background: #00FF41;
+      animation: blink 1s step-end infinite;
+    }
+    @keyframes blink {
+      50% { opacity: 0; }
+    }
+  </style>
+</head>
+<body class="antialiased">
+
+  <!-- Header -->
+  <header class="fixed top-0 left-0 right-0 z-50 bg-[#2B2B2B] text-[#FDF6E3] py-3 px-6 md:px-16">
+    <div class="max-w-6xl mx-auto flex justify-between items-center">
+      <div class="heading-font text-xl">GRAMBOT $GB</div>
+      <div class="flex gap-6 mono-font text-sm">
+        <a href="https://x.com/Grambot_ton" target="_blank" class="hover:text-[#F7B500]">Twitter</a>
+        <a href="https://t.me/grambot_ton" target="_blank" class="hover:text-[#F7B500]">Telegram</a>
+        <a href="https://stonkslabs.com/" target="_blank" class="hover:text-[#F7B500]">StonksLabs</a>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <section class="min-h-screen flex items-center px-6 md:px-16 lg:px-24 py-20 pt-32">
+    <div class="max-w-6xl mx-auto grid md:grid-cols-2 gap-12 items-center">
+      <div>
+        <div class="inline-block bg-[#E85D75] text-[#FDF6E3] px-4 py-2 mono-font text-sm mb-6 border-2 border-[#2B2B2B]" style="transform: rotate(-3deg);">
+          OFFICIAL 02/06/2026
+        </div>
+        <h1 class="heading-font text-6xl md:text-8xl leading-none mb-8 text-[#2B2B2B]">
+          GRAM<br/>BOT<br/>
+          <span class="text-[#0088CC]">$GB</span>
+        </h1>
+        <div class="retro-border bg-white p-6 mb-8">
+          <p class="text-xl leading-relaxed">
+            The bot that witnessed TON become Gram. Born on the first block of the new era. Make TON Great Again.
+          </p>
+        </div>
+        <div class="flex gap-4 flex-wrap">
+          <a href="https://stonkslabs.com/" target="_blank" class="retro-btn px-8 py-4 text-lg heading-font inline-block">
+            ★ LAUNCH ON STONKSLABS ★
+          </a>
+          <a href="https://t.me/grambot_ton" target="_blank" class="retro-btn px-8 py-4 text-lg heading-font inline-block bg-[#F7B500] text-[#2B2B2B]">
+            START BOT
+          </a>
+        </div>
+      </div>
+      <div class="retro-border bg-white p-4">
+        <img src="https://i.ibb.co/fV9KWnsN/38.png" alt="GRAM-BOT Model P" class="w-full">
+        <p class="mono-font text-center mt-4 text-sm">GRAM-BOT Model P</p>
+      </div>
+    </div>
+  </section>
+
+  <div class="zigzag"></div>
+
+  <!-- Terminal -->
+  <section class="px-6 md:px-16 lg:px-24 py-20 bg-[#2B2B2B]/5">
+    <div class="max-w-6xl mx-auto">
+      <div class="text-center mb-12">
+        <span class="mono-font text-[#E85D75] text-sm tracking-widest">0x00: DEV CONSOLE</span>
+        <h2 class="heading-font text-5xl md:text-6xl mt-4 text-[#2B2B2B]">
+          GRAMBOT TERMINAL
+        </h2>
+        <p class="mt-4 text-lg">Direct access to the Gram mainframe. For developers and Gremblins.</p>
+      </div>
+      
+      <div class="terminal">
+        <div class="terminal-header">
+          <div class="mono-font text-sm">grambot@ton:~</div>
+          <div class="terminal-dots">
+            <div class="terminal-dot dot-red"></div>
+            <div class="terminal-dot dot-yellow"></div>
+            <div class="terminal-dot dot-green"></div>
+          </div>
+        </div>
+        <div class="terminal-content text-sm">
+          <div><span class="prompt">grambot@ton:~$</span> ./launch_gb.sh --network=mainnet</div>
+          <div class="success">[OK] Connecting to TON Blockchain...</div>
+          <div class="success">[OK] Detected rebrand: TON → GRAM [02/06/2026]</div>
+          <div class="success">[OK] GRAMBOT $GB initialized</div>
+          <div>&nbsp;</div>
+          <div><span class="prompt">grambot@ton:~$</span> cat contract.txt</div>
+          <div class="comment"># GRAMBOT $GB Smart Contract</div>
+          <div>Token: GRAMBOT</div>
+          <div>Symbol: $GB</div>
+          <div>Supply: 1,000,000,000</div>
+          <div>Decimals: 9</div>
+          <div>Tax: 0/0</div>
+          <div>Owner: Renounced</div>
+          <div>LP: Locked 100% [365 days]</div>
+          <div>&nbsp;</div>
+          <div><span class="prompt">grambot@ton:~$</span> grambot --cmd /gram</div>
+          <div>Fetching Gram price from TON...</div>
+          <div class="success">1 GRAM = $6.9 USD [+13.37% 24h]</div>
+          <div>&nbsp;</div>
+          <div><span class="prompt">grambot@ton:~$</span> grambot --cmd /raid --target=@elonmusk</div>
+          <div class="comment"># Holder verification required...</div>
+          <div class="success">[OK] Wallet connected: 1,337,420 $GB</div>
+          <div class="success">[OK] Raid initiated. 1000 GramBots deployed.</div>
+          <div class="success">[OK] Make TON Great Again.</div>
+          <div>&nbsp;</div>
+          <div><span class="prompt">grambot@ton:~$</span> <span class="cursor"></span></div>
+        </div>
+      </div>
+
+      <div class="mt-8 text-center">
+        <p class="mono-font text-sm mb-4">Want API access? Join Telegram dev channel.</p>
+        <a href="https://t.me/grambot_ton" target="_blank" class="retro-btn px-8 py-3 heading-font inline-block">
+          JOIN DEV CHAT
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <div class="zigzag"></div>
+
+  <!-- News -->
+  <section class="px-6 md:px-16 lg:px-24 py-20 bg-[#0088CC]/10">
+    <div class="max-w-6xl mx-auto">
+      <div class="text-center mb-16">
+        <span class="mono-font text-[#E85D75] text-sm tracking-widest">0x01: THE REBRAND</span>
+        <h2 class="heading-font text-5xl md:text-7xl mt-4 text-[#2B2B2B]">
+          TON → GRAM: +13%
+        </h2>
+      </div>
+      <div class="retro-border bg-white p-4">
+        <img src="https://i.ibb.co/Mx5tsVS4/39.png" alt="GramBot Price Data" class="w-full">
+        <div class="p-6">
+          <p class="text-xl mb-4">CEO Telegram Pavel Durov confirmed: TON rebrands to Gram. The original name returns.</p>
+          <div class="border-l-4 border-[#0088CC] pl-6 italic text-[#555]">
+            "Gram is the original name from the first TON whitepaper. We are returning to our roots and starting a new chapter."
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="zigzag"></div>
+
+  <!-- Bot Features -->
+  <section class="px-6 md:px-16 lg:px-24 py-20">
+    <div class="max-w-6xl mx-auto grid md:grid-cols-2 gap-12 items-center">
+      <div class="retro-border bg-white p-4">
+        <img src="https://i.ibb.co/8LzY19dd/Untitled-design-5.png" alt="GramBot Trading" class="w-full">
+      </div>
+      <div>
+        <span class="mono-font text-[#E85D75] text-sm tracking-widest">0x02: THE BOT</span>
+        <h2 class="heading-font text-5xl md:text-6xl mt-4 mb-8 text-[#2B2B2B]">
+          GuardBot Mode
+        </h2>
+        <div class="space-y-4 text-lg">
+          <p><span class="mono-font text-[#0088CC]">/gram</span> — Real-time Gram price. No CoinGecko.</p>
+          <p><span class="mono-font text-[#E85D75]">/raid</span> — Summon 1000 GramBots. Holder only.</p>
+          <p><span class="mono-font text-[#2A9D8F]">/guard</span> — Anti-spam. Anti-FUD. 24/7.</p>
+          <p><span class="mono-font text-[#F77F00]">/pavel</span> — Durov Mode quotes. Privacy. Freedom.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="zigzag"></div>
+
+  <!-- Moon -->
+  <section class="px-6 md:px-16 lg:px-24 py-20 bg-[#F7B500]/20">
+    <div class="max-w-6xl mx-auto grid md:grid-cols-2 gap-12 items-center">
+      <div>
+        <span class="mono-font text-[#E85D75] text-sm tracking-widest">0x03: THE CULT</span>
+        <h2 class="heading-font text-5xl md:text-6xl mt-4 mb-8 text-[#2B2B2B]">
+          Make TON<br/>Great Again
+        </h2>
+        <div class="retro-border bg-white p-6 space-y-4">
+          <div class="flex justify-between border-b-2 border-dashed border-[#2B2B2B] pb-2">
+            <span>Token</span>
+            <span class="mono-font font-bold">$GB</span>
+          </div>
+          <div class="flex justify-between border-b-2 border-dashed border-[#2B2B2B] pb-2">
+            <span>Supply</span>
+            <span class="mono-font font-bold">1,000,000,000</span>
+          </div>
+          <div class="flex justify-between border-b-2 border-dashed border-[#2B2B2B] pb-2">
+            <span>Tax</span>
+            <span class="mono-font font-bold text-[#2A9D8F]">0/0</span>
+          </div>
+          <div class="flex justify-between">
+            <span>Launch</span>
+            <span class="mono-font font-bold">StonksLabs</span>
+          </div>
+        </div>
+        <p class="mt-6 text-lg">Why 1B? Pavel born 10/10. Why 0 tax? Gram is about freedom.</p>
+      </div>
+      <div class="retro-border bg-white p-4">
+        <img src="https://i.ibb.co/cpXPZ7r/40.png" alt="GramBot To The Moon" class="w-full">
+      </div>
+    </div>
+  </section>
+
+  <div class="zigzag"></div>
+
+  <!-- Roadmap -->
+  <section class="px-6 md:px-16 lg:px-24 py-20">
+    <div class="max-w-6xl mx-auto">
+      <div class="text-center mb-16">
+        <span class="mono-font text-[#E85D75] text-sm tracking-widest">0x04: ROADMAP</span>
+        <h2 class="heading-font text-5xl md:text-7xl mt-4 text-[#2B2B2B]">
+          Step 4: Destroy FUD
+        </h2>
+      </div>
+      <div class="retro-border bg-white p-4">
+        <img src="https://i.ibb.co/Cy0h1Fr/41.png" alt="GramBot vs FUD" class="w-full">
+        <div class="p-6 text-center">
+          <p class="text-2xl heading-font mb-4">The Gram Era has begun.</p>
+          <p>Every FUD destroyed = +1% to Gram. Every $GB holder = 1 soldier in MTGA.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="zigzag"></div>
+
+  <!-- Community -->
+  <section class="px-6 md:px-16 lg:px-24 py-20 bg-[#0088CC]/10">
+    <div class="max-w-6xl mx-auto">
+      <div class="text-center mb-16">
+        <span class="mono-font text-[#E85D75] text-sm tracking-widest">0x05: THE ARMY</span>
+        <h2 class="heading-font text-5xl md:text-7xl mt-4 text-[#2B2B2B]">
+          Connecting The World
+        </h2>
+      </div>
+      <div class="retro-border bg-white p-4">
+        <img src="https://i.ibb.co/v4WnKYxQ/Untitled-design-4.png" alt="GramBot World Map" class="w-full">
+        <div class="p-6 text-center">
+          <p class="text-xl mb-6">Join 10,000+ Gremblins worldwide</p>
+          <div class="flex gap-4 justify-center flex-wrap">
+            <a href="https://t.me/grambot_ton" target="_blank" class="retro-btn px-10 py-4 text-xl heading-font inline-block">
+              ★ JOIN TELEGRAM ★
+            </a>
+            <a href="https://x.com/Grambot_ton" target="_blank" class="retro-btn px-10 py-4 text-xl heading-font inline-block bg-[#2B2B2B]">
+              FOLLOW ON X
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="px-6 md:px-16 lg:px-24 py-32 bg-[#2B2B2B] text-[#FDF6E3] text-center">
+    <h2 class="heading-font text-5xl md:text-7xl leading-tight mb-8">
+      The Future is<br/>
+      <span class="text-[#F7B500]">Now, Daddy-O!</span>
+    </h2>
+    <p class="text-xl mb-12 max-w-2xl mx-auto">
+      Don't be a square! Get your AI agent working while you sip a milkshake. The Gram era starts with you.
+    </p>
+    <a href="https://stonkslabs.com/" target="_blank" class="retro-btn px-12 py-5 text-xl heading-font inline-block bg-[#F7B500] text-[#2B2B2B]">
+      ★ APE $GB NOW ★
+    </a>
+  </section>
+
+  <!-- Footer -->
+  <footer class="px-6 md:px-16 lg:px-24 py-12 bg-[#2B2B2B] text-[#FDF6E3]">
+    <div class="max-w-6xl mx-auto flex flex-col md:flex-row justify-between items-center gap-6">
+      <div class="text-center md:text-left">
+        <p class="mono-font mb-2 opacity-60">
+          $GB is a meme coin with no intrinsic value. DYOR. NFA. WAGMI.
+        </p>
+        <p class="mono-font text-sm opacity-60">
+          No affiliation with Telegram. Only affiliation is with the Gram.
+        </p>
+      </div>
+      <div class="flex gap-6 mono-font">
+        <a href="https://x.com/Grambot_ton" target="_blank" class="hover:text-[#F7B500]">Twitter / X</a>
+        <a href="https://t.me/grambot_ton" target="_blank" class="hover:text-[#F7B500]">Telegram</a>
+        <a href="https://stonkslabs.com/" target="_blank" class="hover:text-[#F7B500]">StonksLabs</a>
+      </div>
+    </div>
+  </footer>
+
+</body>
+</html>
